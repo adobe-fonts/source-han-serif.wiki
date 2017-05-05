@@ -1,0 +1,1 @@
+[Open Issues](https://github.com/adobe-fonts/source-han-serif/issues)
